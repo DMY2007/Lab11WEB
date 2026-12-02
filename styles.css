@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: lightblue;
+    background-image: url("image/background.jpg");
+    background-position: center;
+    background-size: cover;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+nav {
+    padding: 12px 5%;
+    text-align: center;
+    background-color: aliceblue;
+}
+
+nav a {
+    display: inline-block;
+    margin: 4px 10px;
+}
+
+a:link {
+    color: darkgreen;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+a:active {
+    color: darkred;
+}
+
+h1 {
+    margin: 20px 5%;
+    color: navy;
+    font-weight: bold;
+    font-style: normal;
+    text-align: center;
+}
+
+p {
+    margin: 18px 5%;
+    text-indent: 2%;
+    text-align: justify;
+    font-style: italic;
+}
+
+figure {
+    margin: 20px 5%;
+    text-align: center;
+}
+
+img {
+    width: 480px;
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 16px;
+}
